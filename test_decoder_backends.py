@@ -45,7 +45,7 @@ def test_tape_decode_command():
     assert not problems, problems
     assert cmd[:3] == ['/x/tape-decode', 'decode', '--profile']
     assert cmd[3] == 'NTSC_VHS_EP'
-    assert '--ire0-adjust' in cmd and '--subdeemp' in cmd and '--chroma-trap' in cmd
+    assert '--ire0-adjust=backporch' in cmd and '--subdeemp' in cmd and '--chroma-trap' in cmd
     assert cmd[cmd.index('--high-boost') + 1] == '1.5'
     assert '--no_resample' not in cmd and '--no-resample' not in cmd
     assert cmd[cmd.index('--luma-out') + 1] == '/o/out.tbc'

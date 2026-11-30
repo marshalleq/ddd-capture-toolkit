@@ -35,7 +35,7 @@ DECODE_FLAGS = {
     'no_resample': _decode_flag(
         '--no_resample', 'forced', 'No resample', 'Disable resampling', True),
     'ire0_adjust': _decode_flag(
-        '--ire0_adjust', '--ire0-adjust', 'IRE0 adjust', 'Adjust black level to IRE 0', True),
+        '--ire0_adjust', '--ire0-adjust=backporch', 'IRE0 adjust', 'Adjust black level to IRE 0', True),
     'skip_chroma': _decode_flag(
         '--skip_chroma', 'structural', 'Skip chroma', 'Skip chroma decoding (for B&W sources)'),
     'non_linear_deemphasis': _decode_flag(
