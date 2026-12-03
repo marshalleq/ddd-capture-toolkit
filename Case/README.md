@@ -1,6 +1,6 @@
 # DdD Clockgen Lite case, version 1
 
-A 3D printed case for the Domesday Duplicator, a Raspberry Pi Pico (Clockgen Lite), a PCM1802 board and, optionally, Rene Wolf's ADA4857 RF amplifier.
+A 3D printed case for the Domesday Duplicator, a Raspberry Pi Pico (Clockgen Lite) and a PCM1802 board, with a separate optional case for Rene Wolf's ADA4857 RF amplifier.
 
 Build guide: [Domesday Duplicator VHS audio sync with Clockgen Lite](https://digital-archivist.com/domesday-duplicator-vhs-audio-sync/)
 
@@ -10,11 +10,10 @@ The files are attached to the [case-v1 release](https://github.com/marshalleq/dd
 
 | Zip file | What is in it |
 |---|---|
-| `DdD_Clockgen_Lite_Case_v1_with_RF_amp.zip` | Case body with the RF amplifier chamber (STL and multicolour OBJ) |
-| `DdD_Clockgen_Lite_Case_v1_no_RF_amp.zip` | Case body without the amplifier chamber (STL, multicolour OBJ and STEP) |
-| `DdD_Clockgen_Lite_Lids_v1.zip` | The four lids (STL and multicolour OBJ).  Leave out the ADA lid if you have no amplifier chamber |
-| `DdD_Clockgen_Lite_STEP_Master_v1.zip` | STEP master with the case bodies with and without the RF amplifier chamber, the standalone amplifier box, the four lids and the lettering |
-| `DdD_Clockgen_Lite_RF_Case_v1.zip` | The RF amplifier box on its own (STL, multicolour OBJ and STEP) |
+| `DdD_Clockgen_Lite_Main_Case_v1.zip` | The main case, which everyone prints (STL, multicolour OBJ and STEP) |
+| `DdD_Clockgen_Lite_Amp_Case_v1.zip` | The separate amplifier case, only needed with Rene Wolf's RF amp (STL, multicolour OBJ and STEP) |
+| `DdD_Clockgen_Lite_Lids_v1.zip` | The four lids (STL and multicolour OBJ).  The ADA lid is for the amplifier case |
+| `DdD_Clockgen_Lite_STEP_Master_v1.zip` | The STEP master holding the design, for anyone who wants to change it |
 
 ## Printing in more than one colour
 
