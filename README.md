@@ -147,4 +147,4 @@ STL, OBJ and STEP files for a case that holds the Domesday Duplicator, Clockgen 
 
 ## Licence
 
-This project integrates multiple open-source components. See individual component licences for terms.  The 3D printed case is licensed CC BY-SA 4.0, see [Case/README.md](Case/README.md).
+This project integrates multiple open-source components. See individual component licences for terms.  The 3D printed case is licensed CC BY-SA 4.0, with STEP files also offered under GPLv3, see [Case/README.md](Case/README.md).

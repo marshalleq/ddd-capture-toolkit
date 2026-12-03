@@ -13,6 +13,7 @@ The files are attached to the [case-v1 release](https://github.com/marshalleq/dd
 | `DdD_Clockgen_Lite_Case_v1_with_RF_amp.zip` | Case body with the RF amplifier chamber (STL and multicolour OBJ) |
 | `DdD_Clockgen_Lite_Case_v1_no_RF_amp.zip` | Case body without the amplifier chamber (STL, multicolour OBJ and STEP) |
 | `DdD_Clockgen_Lite_Lids_v1.zip` | The four lids (STL and multicolour OBJ).  Leave out the ADA lid if you have no amplifier chamber |
+| `DdD_Clockgen_Lite_STEP_Master_v1.zip` | STEP master with the case body including the RF amplifier chamber, the four lids and the lettering |
 | `DdD_Clockgen_Lite_RF_Case_v1.zip` | The RF amplifier box on its own (STL, multicolour OBJ and STEP) |
 
 ## Printing in more than one colour
@@ -23,9 +24,12 @@ The lids use two colours.  The case bodies use three, because the floor is a dar
 
 ## Licence
 
-Copyright (c) 2026 marshalleq.  This case design is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0).
+Copyright (c) 2026 marshalleq.
 
-The Domesday Duplicator section is based on [DomesdayDuplicator-Case](https://github.com/simoninns/DomesdayDuplicator-Case) by Simon Inns, whose 3D model files are licensed CC BY-SA 4.0 and whose OpenSCAD source files are licensed GPLv3.  I have modified it, fixed some errors and added further chambers.  Simon Inns does not endorse this version.
+- **STL, OBJ and MTL files:** [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0).
+- **STEP files:** your choice of CC BY-SA 4.0 or the GNU General Public License, version 3 or any later version ([GPL-3.0.txt](GPL-3.0.txt)).  They come with no warranty.
+
+The Domesday Duplicator section is based on [DomesdayDuplicator-Case](https://github.com/simoninns/DomesdayDuplicator-Case) by Simon Inns, whose 3D model files are licensed CC BY-SA 4.0 and whose OpenSCAD source files are licensed GPLv3.  In 2026 I redrew it in SolidCraft from his OpenSCAD files, fixed some errors and added further chambers.  Simon Inns does not endorse this version.
 
 ## Trademarks
 
