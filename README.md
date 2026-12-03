@@ -132,6 +132,10 @@ Everything beyond the quick install — workflow, individual pipeline steps, tro
 | Why the scheduling defaults are what they are | [Performance Benchmarks](https://github.com/marshalleq/ddd-capture-toolkit/wiki/Performance-Benchmarks) |
 | Common issues | [Troubleshooting](https://github.com/marshalleq/ddd-capture-toolkit/wiki/Troubleshooting) |
 
+## 3D printed case
+
+STL, OBJ and STEP files for a case that holds the Domesday Duplicator, Clockgen Lite, the PCM1802 board and an optional RF amplifier are in the [case-v1 release](https://github.com/marshalleq/ddd-capture-toolkit/releases/tag/case-v1).  See [Case/README.md](Case/README.md) for printing notes and the licence.
+
 ## Credits
 
 - [vhs-decode](https://github.com/oyvindln/vhs-decode) — VHS RF decoding
@@ -143,4 +147,4 @@ Everything beyond the quick install — workflow, individual pipeline steps, tro
 
 ## Licence
 
-This project integrates multiple open-source components. See individual component licences for terms.
+This project integrates multiple open-source components. See individual component licences for terms.  The 3D printed case is licensed CC BY-SA 4.0, with STEP files also offered under GPLv3, see [Case/README.md](Case/README.md).
